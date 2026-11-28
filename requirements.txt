@@ -1,0 +1,7 @@
+google-adk
+pandas
+python-dotenv
+openpyxl
+SQLAlchemy
+psycopg2-binary
+pytest
